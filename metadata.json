@@ -1,0 +1,8 @@
+{
+  "name": "SinnohLens — SillyTavern RP Visualizer",
+  "description": "Real-time SillyTavern RP overlay panel in Pokémon Platinum 2.5D style with vector world map, interactive limb inspection and treatment, OpenRouter/Gemini analysis, and XR Blocks spatial mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
